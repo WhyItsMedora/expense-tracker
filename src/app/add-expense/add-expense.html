@@ -1,0 +1,45 @@
+<h2 class="text-center pt-4 mb-4">Add Expense</h2>
+
+<div class="d-flex justify-content-center">
+  <form class="card p-4 shadow-sm add-expense-form" (ngSubmit)="addExpense()">
+
+    <div class="mb-3">
+      <label class="form-label fw-semibold">Expense Title</label>
+      <input 
+        class="form-control" 
+        placeholder="Enter expense title"
+        [(ngModel)]="title" 
+        name="title"
+      >
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label fw-semibold">Amount ($)</label>
+      <input 
+        type="number" 
+        class="form-control"
+        [(ngModel)]="amount" 
+        name="amount"
+        placeholder="0"
+      >
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label fw-semibold">Category</label>
+      <select 
+        class="form-control"
+        [(ngModel)]="category" 
+        name="category"
+      >
+        <option disabled selected>Select category</option>
+        @for (c of categories(); track c) {
+          <option [value]="c">{{ c }}</option>
+        }
+      </select>
+    </div>
+
+    <button class="btn btn-primary w-100 mt-2">Add Expense</button>
+
+  </form>
+</div>
+

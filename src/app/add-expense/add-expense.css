@@ -1,0 +1,13 @@
+.add-expense-form {
+  width: 420px;
+  border-radius: 10px;
+}
+
+.form-label {
+  font-size: 0.95rem;
+}
+
+input, select {
+  height: 45px;
+  font-size: 0.95rem;
+}

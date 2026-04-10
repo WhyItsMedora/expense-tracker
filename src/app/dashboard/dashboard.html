@@ -1,0 +1,39 @@
+<h2 class="mb-4 text-center pt-4">Dashboard</h2>
+
+<div class="d-flex justify-content-center">
+  <div class="row g-4" style="max-width: 900px;">
+
+  <!-- Blue Box -->
+<div class="col-md-6">
+    <div class="card stat-card blue-card text-center">
+      <h5 class="label">Total Expenses</h5>
+      <h3 class="value blue-text">{{ totalExpenses() | currency }}</h3>
+    </div>
+  </div>
+
+  <!-- Green Boxes -->
+  <div class="col-md-6">
+    <div class="card stat-card green-card text-center">
+      <h5 class="label">Number of Expenses</h5>
+      <h3 class="value green-text">{{ numberOfExpenses() }}</h3>
+    </div>
+  </div>
+
+  <div class="col-md-6">
+    <div class="card stat-card green-card text-center">
+      <h5 class="label">Highest Expense</h5>
+      <h3 class="value green-text">{{ highestExpense()?.amount || 0 | currency }}</h3>
+    </div>
+  </div>
+
+  <div class="col-md-6">
+    <div class="card stat-card green-card text-center">
+      <h5 class="label">Average Expense per Transaction</h5>
+      <h3 class="value green-text">{{ averageExpense() | currency }}</h3>
+    </div>
+  </div>
+
+</div>
+
+
+
